@@ -1,0 +1,5 @@
+Hospital,Department,Role,Title,Date,ShiftTime,Hours,PayINR,DistanceKm,CertRequired,Urgent,Notes
+Sunrise Multispeciality,ICU,Doctor,Intensivist (Critical Care),2026-12-10,Night 20:00-08:00,12,18500,3.2,ACLS,true,Report to 3rd Floor ICU Nursing Station
+Sahyadri Care Hospital,Emergency,Doctor,ER Duty Medical Officer,2026-12-11,Day 08:00-20:00,12,13500,4.8,MBBS,true,Casualty wing triage coverage
+Deenanath Memorial,General Ward,Nurse,Senior ICU Staff Nurse,2026-12-12,Night 20:00-08:00,12,5200,5.1,GNM/BSc,false,4-bed step-down unit
+Ruby Hall Annex,OT,Doctor,Anaesthesia Locum Consultant,2026-12-13,Day 08:00-16:00,8,16000,7.4,MD/DNB,false,Elective ortho list OT-2

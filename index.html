@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ice-navy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedConnect — Interactive Prototype &amp; Theme Preview</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Preview Control Bar -->
+  <header class="preview-bar" aria-label="Prototype Controls">
+    <div class="preview-bar-inner">
+      <div class="preview-group">
+        <span class="preview-label">View:</span>
+        <div class="segmented-pill" role="tablist" aria-label="Role Switcher">
+          <button type="button" class="role-btn active" data-role="clinician">Clinician App</button>
+          <button type="button" class="role-btn" data-role="coordinator">Hospital Coordinator</button>
+        </div>
+      </div>
+
+      <div class="preview-group theme-group">
+        <span class="preview-label">Theme:</span>
+        <div class="theme-switcher" role="group" aria-label="Color Theme Switcher">
+          <button type="button" class="theme-btn active" data-theme-target="ice-navy">
+            <span class="swatch-dot" style="background:#0F172A"></span>1. Ice Navy
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="warm-teal">
+            <span class="swatch-dot" style="background:#0F4C5C"></span>2. Warm Teal
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="hospital-blue">
+            <span class="swatch-dot" style="background:#005EB8"></span>3. Hospital Blue
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="neutral-mist">
+            <span class="swatch-dot" style="background:#DC2626"></span>4. Neutral Mist
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="dark-crimson">
+            <span class="swatch-dot" style="background:#E11D48"></span>5. Dark Crimson
+          </button>
+        </div>
+      </div>
+
+      <div class="preview-actions">
+        <button type="button" id="btn-auth-toggle" class="mini-ghost-btn" title="Preview Sign-in Screen">Sign-in Screen</button>
+        <button type="button" id="btn-reset-demo" class="mini-ghost-btn" title="Reset Demo Data">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main id="app-root" class="app-root">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <!-- Global Modal / Bottom Sheet Host -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-container" class="modal-sheet"></div>
+  </div>
+
+  <!-- Toast Host -->
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
