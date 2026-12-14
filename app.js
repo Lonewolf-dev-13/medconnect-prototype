@@ -883,7 +883,7 @@ function renderShiftsCalendar(user) {
     `;
   }
 
-  const dayShifts = state.shifts.filter(s => s.date === state.selectedDate && (s.bookedBy === state.currentUserKey || s.status === 'OPEN'));
+  const dayShifts = state.shifts.filter(s => s.date === state.selectedDate && (s.bookedBy === state.currentUserKey || (s.status === 'OPEN' && isShiftEligible(s, user))));
   const isDayOff = state.offDays.includes(state.selectedDate);
 
   return `
